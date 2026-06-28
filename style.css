@@ -1,0 +1,57 @@
+body {
+    width: 60%;
+    margin: auto;
+}
+
+h1 {
+    margin: 20px;
+    text-align: center;
+}
+
+.cajas {
+    display: flex;
+    flex-direction: column;
+}
+
+#amarilla,
+#celeste,
+#roja {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 140px;
+    padding: 20px 0;
+}
+
+#amarilla{
+    background:#ffcc00;
+}
+
+#celeste{
+    background:#66ccff;
+}
+
+#roja{
+    background:#ff6666;
+}
+
+#verde {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #99ff99;
+    height: 45px;
+}
+
+img {
+    width: 100px;
+    height: 130px;
+    background: white;
+    padding: 5px;
+    object-fit: cover;
+}
+
+.medio{
+    width:230px;
+    height:120px;
+}
